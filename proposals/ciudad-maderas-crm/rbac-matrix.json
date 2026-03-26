@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "roles": [
+    {
+      "name": "sales_advisor",
+      "homeModules": ["leads", "pipeline", "calls", "agenda", "inbox"],
+      "permissions": {
+        "lead": ["view", "edit", "assign_self"],
+        "opportunity": ["view", "edit", "advance_stage"],
+        "contract_case": ["view"],
+        "handoff_task": ["create", "view"],
+        "analytics": ["view_team_limited"]
+      }
+    },
+    {
+      "name": "marketing_manager",
+      "homeModules": ["campaigns", "content_studio", "audiences", "attribution"],
+      "permissions": {
+        "campaign": ["view", "edit", "launch"],
+        "lead": ["view", "export_segmented"],
+        "analytics": ["view", "create_report"],
+        "ai_content": ["generate", "publish_with_approval"]
+      }
+    },
+    {
+      "name": "legal_analyst",
+      "homeModules": ["contracts", "compliance_queue", "approvals"],
+      "permissions": {
+        "contract_case": ["view", "edit", "approve"],
+        "opportunity": ["view"],
+        "pricing_exception": ["view", "approve"],
+        "document": ["view", "request_update"]
+      }
+    },
+    {
+      "name": "post_sale_specialist",
+      "homeModules": ["delivery_milestones", "tickets", "collections_view", "inbox"],
+      "permissions": {
+        "contract_case": ["view", "edit_milestones"],
+        "ticket": ["create", "view", "resolve"],
+        "payment_event": ["view"],
+        "handoff_task": ["view", "complete"]
+      }
+    },
+    {
+      "name": "executive",
+      "homeModules": ["command_center", "forecast", "risk", "org_metrics"],
+      "permissions": {
+        "analytics": ["view_global", "export"],
+        "opportunity": ["view_global"],
+        "contract_case": ["view_global"],
+        "ai_agent": ["view_performance"]
+      }
+    },
+    {
+      "name": "it_admin",
+      "homeModules": ["identity", "integrations", "audit", "ai_policies"],
+      "permissions": {
+        "user": ["create", "disable", "assign_role"],
+        "integration": ["create", "edit", "disable"],
+        "audit_log": ["view"],
+        "ai_policy": ["view", "edit"]
+      }
+    }
+  ]
+}
